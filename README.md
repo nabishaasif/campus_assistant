@@ -1,10 +1,10 @@
 # campus_assistant
 
-A new Flutter project.
+A Flutter application for campus management and student utilities.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a Flutter application for campus assistance built with Flutter, Dart, and Firebase.
 
 A few resources to get you started if this is your first Flutter project:
 
@@ -103,11 +103,3 @@ Deploy the included Firestore rules after confirming the data model:
 
 ```shell
 firebase deploy --only firestore:rules
-```
-
-Student accounts receive the `student` role during signup. Assign cafe manager
-roles (`newcafemanager`, `oldcafemanager`, or `desicafemanager`) or promote an
-administrator by setting `users/{uid}.role` in the Firebase console.
-
-Profile settings save the selected semester to Firestore. Profile photos are
-kept locally on the device and are not uploaded to Firebase.
